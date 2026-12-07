@@ -103,5 +103,5 @@ Histone values are log2(L/H) ratios centered on the mean pretreatment log2 ratio
 
 ChatGPT/Codex assisted with project planning, code development, figure preparation, and report writing. The project AI-use records are provided in [AI_documentation/](AI_documentation/):
 
-- [AI Chat History](AI_documentation/AI%20Chat%20History.docx)
+- [AI Chat History](AI_documentation/AI_Chat_History.docx)
 - [AI-assisted Implementation Plan](AI_documentation/AI-assisted%20Implementation%20Plan.docx)
