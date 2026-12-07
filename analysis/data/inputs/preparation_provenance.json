@@ -1,9 +1,0 @@
-{
-  "generated_utc": "2026-12-06T03:40:43.361715+00:00",
-  "selection": "Shared POT plus estrogen-deprived MCF7 dormancy at months 1 and 2 and awakening; excludes TAM, UT, and terminal end points.",
-  "day_note": "Days 30 and 60 are nominal labels for GEO's month 1 and month 2; awakening has no common collection day and is NA.",
-  "annotation_source": "https://ftp.ensembl.org/pub/release-96/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz",
-  "annotation_policy": "Exact versioned transcript IDs, unversioned Ensembl gene IDs; retain alternate loci as separate gene IDs.",
-  "histone_source": "https://ndownloader.figshare.com/files/46022868",
-  "histone_note": "Unmodified Supplementary Table 8 workbook; independent experiment, not matched RNA samples."
-}
