@@ -1,0 +1,5 @@
+Mode: existing
+RNA result tables: /fixed/supplementary
+Histone workbook: /fixed/analysis/data/histone/table8.xlsx
+The figure compares stages across separate RNA and histone experiments.
+RAD23A/B are testable candidates; RNA abundance does not measure catalytic activity.
