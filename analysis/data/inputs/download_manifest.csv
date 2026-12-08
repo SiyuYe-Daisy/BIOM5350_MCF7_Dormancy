@@ -1,0 +1,16 @@
+accession,source_url,path,bytes,sha256
+GSE234171,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE234nnn/GSE234171/soft/GSE234171_family.soft.gz,sources/GSE234171_family.soft.gz,6023,d9025425bb343cb95615f1b9ae8a031f97e609402eb697bddf9e257e41c7e2f6
+GSM7451128,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451128/suppl/GSM7451128_R1.abundance.tsv.gz,kallisto/GSM7451128_R1.abundance.tsv.gz,2729294,f31ef474f5c569648c24a91c73b6db130c03a737e743e233d22967cea164de0e
+GSM7451129,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451129/suppl/GSM7451129_R2.abundance.tsv.gz,kallisto/GSM7451129_R2.abundance.tsv.gz,2689388,7f8a95e6bdab77c54ce98a697d6601eee708f2c204003241a45bfea365ad3f12
+GSM7451130,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451130/suppl/GSM7451130_R3.abundance.tsv.gz,kallisto/GSM7451130_R3.abundance.tsv.gz,2705520,0f8eea8cfb4bccda72f0b5f5b021c232a48d1ff6928b8caa9bfc9fb111254d2a
+GSM7451145,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451145/suppl/GSM7451145_R16.abundance.tsv.gz,kallisto/GSM7451145_R16.abundance.tsv.gz,2585799,cd0f534d4e271f79e06cffadd399b92cc8b90e3f24cb7f196bf4d3b40ebd81cb
+GSM7451147,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451147/suppl/GSM7451147_R17.abundance.tsv.gz,kallisto/GSM7451147_R17.abundance.tsv.gz,2757845,03acfb59eff33843e8875950057c82914eb842c5c95c6aebc3d228fea5c740a9
+GSM7451151,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451151/suppl/GSM7451151_R20.abundance.tsv.gz,kallisto/GSM7451151_R20.abundance.tsv.gz,2711823,75efec3a45b6a3a5176f6157f02618c2fc937e6afeea855a2b91aa316b10cab5
+GSM7451152,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451152/suppl/GSM7451152_R21.abundance.tsv.gz,kallisto/GSM7451152_R21.abundance.tsv.gz,2766861,e553b302268454bcd28788fbf6d97e4cef83825db627a04c32d78bdfa76f7f9b
+GSM7451163,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451163/suppl/GSM7451163_R30.abundance.tsv.gz,kallisto/GSM7451163_R30.abundance.tsv.gz,2749400,4d81cfaa9c80e4890ace6184297f2454f854883de2d65477045710ceae685b82
+GSM7451168,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451168/suppl/GSM7451168_R35.abundance.tsv.gz,kallisto/GSM7451168_R35.abundance.tsv.gz,2774116,afc722d377b34fb615efc2bdaf103f9bcd557e0e3d5baf71a2dde94c346ab36c
+GSM7451170,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451170/suppl/GSM7451170_R36.abundance.tsv.gz,kallisto/GSM7451170_R36.abundance.tsv.gz,2742060,391e064afd0c524c227b2c75c348779507861777ca416047b09bbe9234bdcd1e
+GSM7451171,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451171/suppl/GSM7451171_R37.abundance.tsv.gz,kallisto/GSM7451171_R37.abundance.tsv.gz,2773708,4e3ffff39910637d0981e61c393a833166c52c00812564fc860297a706cbd5ee
+GSM7451172,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7451nnn/GSM7451172/suppl/GSM7451172_R38.abundance.tsv.gz,kallisto/GSM7451172_R38.abundance.tsv.gz,2755528,32646ef4c2b646157694ceea40dd68a733a74c382cd70118c268f0f6465888ef
+Ensembl96,https://ftp.ensembl.org/pub/release-96/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz,sources/Homo_sapiens.GRCh38.cdna.all.fa.gz,68873869,5252918f41c84ed5965e0398087eb5c5933d6b14894c7936260cb8910e198fb8
+Figshare46022868,https://ndownloader.figshare.com/files/46022868,histone/table8.xlsx,32499,061995473a27c768c83643afe077b6aab993f69bc31552e776c4c8bf232b9c5b

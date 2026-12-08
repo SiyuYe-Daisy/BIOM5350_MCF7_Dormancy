@@ -1,0 +1,6 @@
+Mode: existing
+Data folder: analysis/data (repository copies)
+RNA result tables: /Users/siyuye/Desktop/Penn Course/26 Fall/Intro to Bioinfomatics_BIOM5350/Final Project_Siyu Ye/BIOM5350_MCF7_Dormancy/supplementary
+Histone workbook: /Users/siyuye/Desktop/Penn Course/26 Fall/Intro to Bioinfomatics_BIOM5350/Final Project_Siyu Ye/BIOM5350_MCF7_Dormancy/analysis/data/histone/table8.xlsx
+The figure compares stages across separate RNA and histone experiments.
+RAD23A/B are testable candidates; RNA abundance does not measure catalytic activity.

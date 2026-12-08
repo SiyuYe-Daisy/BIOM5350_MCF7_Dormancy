@@ -1,0 +1,18 @@
+# Optional Conda environment for the full analysis (R 4.4.3, DESeq2 1.46).
+# The project also runs with CRAN/Bioconductor R 4.6.1 on macOS (DESeq2 1.52.0);
+# see analysis/VALIDATION.md. Create with:
+#   conda env create -f analysis/environment.yml && conda activate mcf7-epigenetic
+name: mcf7-epigenetic
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.9
+  - r-base=4.4.3
+  - bioconductor-deseq2=1.46.0
+  - bioconductor-tximport=1.34.0
+  - r-readxl=1.6.0
+  - r-ggplot2=4.0.5
+  - r-patchwork=1.3.2
+  - r-scales=1.4.0
+  - r-ragg
