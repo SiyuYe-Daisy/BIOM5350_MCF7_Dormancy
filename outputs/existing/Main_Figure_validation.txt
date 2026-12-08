@@ -1,8 +1,0 @@
-Figure data and output checks: RNA estimates are read from the analysis tables.
-Displayed gene-mark relationships: 25
-Unique displayed genes: 22
-RNA heatmap cells: 100
-All four comparisons and all associated curated genes are retained.
-Five-mark context and all 32 peptide forms use a shared +/-3 log2-change scale; no row scaling.
-n=1 labels: H3K27me3 at D30/D60 and H3K36me2 at D60; missing values preserved.
-No fitting, normalization, FDR recalculation, or significance-based gene selection was performed.
